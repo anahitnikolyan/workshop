@@ -1,3 +1,4 @@
-Hello-from-local-branch-and-main
-This-is-my-first-workshop
-I-am-learning-Git
+
+This is the first line.
+This is the second line.
+This is the third line.
